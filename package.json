@@ -1,0 +1,19 @@
+{
+  "name": "calculadora-expo-historico-e-supabase",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "expo start --lan",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "node tests/smoke.test.mjs"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "latest",
+    "expo": "latest",
+    "react": "latest",
+    "react-native": "latest"
+  },
+  "devDependencies": {}
+}

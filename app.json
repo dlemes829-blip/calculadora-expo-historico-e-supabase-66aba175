@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "calculadora Expo historico e Supabase",
+    "slug": "calculadora-expo-historico-e-supabase",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark"
+  }
+}
